@@ -1,4 +1,3 @@
-import { TOKEN_PROGRAM_ID } from "@solana/spl-token"
 import {
   PublicKey,
   SystemProgram,
@@ -171,18 +170,6 @@ export function createRedeemInstruction(
   })
 }
 
-// let account_info_iter = &mut accounts.iter();
-//     let user = next_account_info(account_info_iter)?;
-//     let nft_token_account = next_account_info(account_info_iter)?;
-//     let nft_mint = next_account_info(account_info_iter)?;
-//     let nft_edition = next_account_info(account_info_iter)?;
-//     let stake_state = next_account_info(account_info_iter)?;
-//     let program_authority = next_account_info(account_info_iter)?;
-//     let stake_mint = next_account_info(account_info_iter)?;
-//     let stake_authority = next_account_info(account_info_iter)?;
-//     let user_stake_ata = next_account_info(account_info_iter)?;
-//     let token_program = next_account_info(account_info_iter)?;
-//     let metadata_program = next_account_info(account_info_iter)?;
 export function createUnstakeInstruction(
   nftHolder: PublicKey,
   nftTokenAccount: PublicKey,

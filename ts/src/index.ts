@@ -16,7 +16,6 @@ import { createNft } from "./utils/setup"
 import { PROGRAM_ID } from "./utils/constants"
 import { getStakeAccount } from "./utils/accounts"
 import {
-  getAssociatedTokenAddress,
   getOrCreateAssociatedTokenAccount,
   TOKEN_PROGRAM_ID,
 } from "@solana/spl-token"
